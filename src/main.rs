@@ -7,7 +7,7 @@ fn main() {
     loop {
         match listener.accept() {
             Ok((stream, address)) => {
-                println!("Connection established from {:?}", address);
+                println!("someone connected");
                 // Handle the connection (stream) here
             }
             Err(e) => {
